@@ -40,7 +40,6 @@ class Solution {
                 }
             }
         }
-
         return best === null ? [-1] : best;
     }
 }

@@ -24,7 +24,6 @@ class Solution {
         for (let i = 0; i <= peak; i++) {
             ans.push(r - peak + i);
         }
-
         // Decreasing part
         for (let i = 1; i < n - peak; i++) {
             ans.push(r - i);

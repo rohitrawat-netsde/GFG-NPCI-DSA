@@ -28,7 +28,6 @@ class Solution {
         for (let i = 0; i <= peak; i++) {
             ans.push(r - peak + i);
         }
-
         // Build decreasing part
         for (let i = 1; i <= n - 1 - peak; i++) {
             ans.push(r - i);
